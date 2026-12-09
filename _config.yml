@@ -1,0 +1,12 @@
+theme: minima
+title: 拓扑理念论
+description: 等变拓扑的分类学与变换理论
+markdown: kramdown
+mathjax: true
+kramdown:
+  math_engine: mathjax
+plugins:
+  - jekyll-feed
+exclude:
+  - LICENSE
+  - robots.txt
